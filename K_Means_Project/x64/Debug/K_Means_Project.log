@@ -1,0 +1,5 @@
+﻿  K_Means_Project.cpp
+C:\Users\alexa\source\repos\K_Means_Project\K_Means_Project\K_Means_Project.cpp(16,16): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+C:\Users\alexa\source\repos\K_Means_Project\K_Means_Project\K_Means_Project.cpp(21,30): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\alexa\source\repos\K_Means_Project\K_Means_Project\K_Means_Project.cpp(22,30): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  K_Means_Project.vcxproj -> C:\Users\alexa\source\repos\K_Means_Project\x64\Debug\K_Means_Project.exe

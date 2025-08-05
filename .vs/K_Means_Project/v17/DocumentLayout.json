@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alexa\\source\\repos\\K_Means_Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F94FC4AA-8423-4A0D-9772-4450CB2F568A}|K_Means_Project\\K_Means_Project.vcxproj|C:\\Users\\alexa\\source\\repos\\K_Means_Project\\K_Means_Project\\K_Means_Project.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F94FC4AA-8423-4A0D-9772-4450CB2F568A}|K_Means_Project\\K_Means_Project.vcxproj|solutionrelative:K_Means_Project\\K_Means_Project.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "K_Means_Project.cpp",
+              "DocumentMoniker": "C:\\Users\\alexa\\source\\repos\\K_Means_Project\\K_Means_Project\\K_Means_Project.cpp",
+              "RelativeDocumentMoniker": "K_Means_Project\\K_Means_Project.cpp",
+              "ToolTip": "C:\\Users\\alexa\\source\\repos\\K_Means_Project\\K_Means_Project\\K_Means_Project.cpp",
+              "RelativeToolTip": "K_Means_Project\\K_Means_Project.cpp",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAkwJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-18T12:13:21.229Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
